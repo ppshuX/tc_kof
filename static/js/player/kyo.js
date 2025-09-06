@@ -1,5 +1,5 @@
 import { Player } from "./base.js";
-import { GIF } from '/static/js/utils/gif.js';
+import { GIF } from '../utils/gif.js';
 
 export class Kyo extends Player {
     constructor(root, info) {
